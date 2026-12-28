@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Second Voyage: a boat with half a compact disc for a sail">
+  <rect fill="#12405A" width="512" height="512"/>
+  <g transform="translate(-14 -14) scale(.985)"><path fill="#F6E7C4" stroke="#F6E7C4" stroke-width=".8" d="M268.0 158.0L268.0 48.0A164 164 0 0 0 186.0 70.0L241.0 165.2A54 54 0 0 1 268.0 158.0Z"/>
+  <path fill="#F9C76A" stroke="#F9C76A" stroke-width=".8" d="M241.0 165.2L186.0 70.0A164 164 0 0 0 126.0 130.0L221.2 185.0A54 54 0 0 1 241.0 165.2Z"/>
+  <path fill="#F28C4B" stroke="#F28C4B" stroke-width=".8" d="M221.2 185.0L126.0 130.0A164 164 0 0 0 104.0 212.0L214.0 212.0A54 54 0 0 1 221.2 185.0Z"/>
+  <path fill="#F6E7C4" stroke="#F6E7C4" stroke-width=".8" d="M214.0 212.0L104.0 212.0A164 164 0 0 0 126.0 294.0L221.2 239.0A54 54 0 0 1 214.0 212.0Z"/>
+  <path fill="#7CC7C3" stroke="#7CC7C3" stroke-width=".8" d="M221.2 239.0L126.0 294.0A164 164 0 0 0 186.0 354.0L241.0 258.8A54 54 0 0 1 221.2 239.0Z"/>
+  <path fill="#CFE9DF" stroke="#CFE9DF" stroke-width=".8" d="M241.0 258.8L186.0 354.0A164 164 0 0 0 268.0 376.0L268.0 266.0A54 54 0 0 1 241.0 258.8Z"/>
+  <path fill="#F6E7C4" stroke="#F6E7C4" stroke-width=".8" d="M268.0 178.0L268.0 165.0A47 47 0 0 0 268.0 259.0L268.0 246.0A34 34 0 0 1 268.0 178.0Z"/>
+  <rect fill="#C98B4E" x="268" y="34" width="13" height="372"/>
+  <path fill="#F6E7C4" d="M294 74Q398 214 424 356Q352 366 294 356Z"/>
+  <path fill="#E2562F" d="M84 388H462Q440 452 396 476H150Q104 446 84 388Z"/>
+  <path fill="#A93A22" d="M103 428H444Q426 460 396 476H150Q119 456 103 428Z"/></g>
+  <path fill="#8FD0D3" d="M0 428Q32 415 64 428T128 428Q160 415 192 428T256 428Q288 415 320 428T384 428Q416 415 448 428T512 428V512H0Z"/>
+  <path fill="#1F6F8B" d="M0 443Q32 430 64 443T128 443Q160 430 192 443T256 443Q288 430 320 443T384 443Q416 430 448 443T512 443V512H0Z"/>
+</svg>
