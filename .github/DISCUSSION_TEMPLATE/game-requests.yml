@@ -1,0 +1,36 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Is the game in the list already? Then vote for it there with the arrow, that counts for more than asking twice.
+
+        If not, write **the game's name as the title**, one game at a time. We can't make them all, but we read every one.
+  - type: input
+    id: released
+    attributes:
+      label: Year and system
+      description: Roughly is fine.
+      placeholder: 1996, DOS
+    validations:
+      required: true
+  - type: dropdown
+    id: copy
+    attributes:
+      label: Do you own a copy?
+      description: >-
+        A remake is made from an original, and every player needs their own. Please don't attach or link to any of its
+        files: they aren't ours to share.
+      options:
+        - Yes, on disc or diskette
+        - Yes, a digital copy from a shop
+        - Not any more
+        - "No"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why this game?
+      description: What makes it worth playing again, and what stops you from playing it today?
+    validations:
+      required: true
