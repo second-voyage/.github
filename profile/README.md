@@ -24,7 +24,7 @@ Old PC games, brought to the computers of today. They are made with [Godot](http
 <a href="https://2ndvoyage.com/havets-hersker/"><img src="images/havets-hersker.jpg" alt="Havets Hersker: a harbor town with ships"></a>
 <h3>Havets Hersker</h3>
 <p>A remake of <i>Herrscher der Meere</i> (1997), as it played in Norwegian: trade and war at sea from the year 1500. In Norwegian and English.</p>
-<p><a href="https://2ndvoyage.com/havets-hersker/">Web page</a> · <a href="https://github.com/second-voyage/havets-hersker">Source</a> · First release to come</p>
+<p><a href="https://2ndvoyage.com/havets-hersker/">Web page</a> · <a href="https://github.com/second-voyage/havets-hersker/releases/latest">Download</a> · <a href="https://github.com/second-voyage/havets-hersker">Source</a></p>
 </td>
 </tr>
 </table>
