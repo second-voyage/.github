@@ -9,22 +9,22 @@ Old PC games, brought to the computers of today. They are made with [Godot](http
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://second-voyage.github.io/openfire/"><img src="images/open-fire.jpg" alt="Open Fire: vehicles on a low-poly island"></a>
+<a href="https://2ndvoyage.com/open-fire/"><img src="images/open-fire.jpg" alt="Open Fire: vehicles on a low-poly island"></a>
 <h3>Open Fire</h3>
 <p>A low-poly remake of <i>Return Fire</i> (1996). Find the enemy's flag and drive it home in a jeep, against the computer, in split screen or online.</p>
-<p><a href="https://second-voyage.github.io/openfire/">Web page</a> · <a href="https://github.com/second-voyage/openfire/releases/latest">Download</a> · <a href="https://github.com/second-voyage/openfire">Source</a></p>
+<p><a href="https://2ndvoyage.com/open-fire/">Web page</a> · <a href="https://github.com/second-voyage/openfire/releases/latest">Download</a> · <a href="https://github.com/second-voyage/openfire">Source</a></p>
 </td>
 <td width="33%" valign="top">
-<a href="https://second-voyage.github.io/sea-legends/"><img src="images/sea-legends.jpg" alt="Sea Legends: a ship of the 17th century at sea"></a>
+<a href="https://2ndvoyage.com/sea-legends/"><img src="images/sea-legends.jpg" alt="Sea Legends: a ship of the 17th century at sea"></a>
 <h3>Sea Legends</h3>
 <p>The DOS pirate game of 1996, without DOSBox. The original's own code runs inside Godot, with its mistakes corrected and new graphics if you want them.</p>
-<p><a href="https://second-voyage.github.io/sea-legends/">Web page</a> · <a href="https://github.com/second-voyage/sea-legends/releases/latest">Download</a> · <a href="https://github.com/second-voyage/sea-legends">Source</a></p>
+<p><a href="https://2ndvoyage.com/sea-legends/">Web page</a> · <a href="https://github.com/second-voyage/sea-legends/releases/latest">Download</a> · <a href="https://github.com/second-voyage/sea-legends">Source</a></p>
 </td>
 <td width="33%" valign="top">
-<a href="https://second-voyage.github.io/havets-hersker/"><img src="images/havets-hersker.jpg" alt="Havets Hersker: a harbor town with ships"></a>
+<a href="https://2ndvoyage.com/havets-hersker/"><img src="images/havets-hersker.jpg" alt="Havets Hersker: a harbor town with ships"></a>
 <h3>Havets Hersker</h3>
 <p>A remake of <i>Herrscher der Meere</i> (1997), as it played in Norwegian: trade and war at sea from the year 1500. In Norwegian and English.</p>
-<p><a href="https://second-voyage.github.io/havets-hersker/">Web page</a> · <a href="https://github.com/second-voyage/havets-hersker">Source</a> · First release to come</p>
+<p><a href="https://2ndvoyage.com/havets-hersker/">Web page</a> · <a href="https://github.com/second-voyage/havets-hersker">Source</a> · First release to come</p>
 </td>
 </tr>
 </table>
