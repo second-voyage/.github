@@ -1,7 +1,5 @@
 <p align="center"><a href="https://2ndvoyage.com"><img src="images/banner.png" alt="Second Voyage. Old PC games, setting out again. A small sailing ship with a floppy disk for a sail."></a></p>
 
-<p align="center"><a href="https://2ndvoyage.com"><b>2ndvoyage.com</b></a></p>
-
 Old PC games, brought to the computers of today. They are made with [Godot](https://godotengine.org), run on Windows, macOS and Linux, and are free software.
 
 **You need your own copy of each original.** None of its files are in the repositories or the downloads.
